@@ -27,4 +27,4 @@ Future Improvements:
 Improve and automate the web scraper, 
 Include additional product categories,
 Expand data collection to more online retailers,
-Incorporate sales data to improve prediction accuracy,
+Incorporate sales data to improve prediction accuracy.
